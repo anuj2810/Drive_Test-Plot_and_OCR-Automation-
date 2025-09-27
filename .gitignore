@@ -1,0 +1,12 @@
+input/
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS artifacts
+Thumbs.db
+.DS_Store
